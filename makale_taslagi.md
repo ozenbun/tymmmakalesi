@@ -1,7 +1,6 @@
-# Maarif Modeli soruları değiştirdi mi?
-## 9. sınıf Türk dili ve edebiyatı ders kitaplarındaki metin altı soruların soru kadranına göre karşılaştırılması
+# 2018 Programı ve TYMM 9. Sınıf Türk Dili ve Edebiyatı Ders Kitaplarındaki Metin Altı Soruların Soru Kadranına Göre Karşılaştırılması
 
-> **Çalışma notu:** Bu dosya, `kadran_plani.pdf` temel alınarak hazırlanmış makale taslağıdır. Soru maddelerinin nihai kodlaması, ikinci kodlayıcıyla uzlaşma ve kappa hesabı henüz tamamlanmamıştır. Bu nedenle bulgulara ilişkin sayısal sonuçlar ve sonuç cümleleri köşeli parantezli alanlarda bırakılmış; hiçbir frekans, anlamlılık değeri veya güvenirlik katsayısı varsayılmamıştır. Kullanıcı kararıyla kapsam 9. sınıfla sınırlandırılmıştır; planın 150 soru eşiği aşılamazsa 10. sınıfı ekleme koşulu bu sürümde uygulanmayacaktır. Bu kapsam sapması gönderim öncesi yöntem ve sınırlılıklarda açıkça raporlanmalı; köşeli alanlar gerçek analiz çıktılarıyla doldurulmalıdır.
+> **Çalışma notu:** Bu makale, soru kadranı kodlarının model destekli ilk tasnifine dayanan bir araştırma taslağıdır. Envanterdeki 229 adayın 186'sı (2018: 160; TYMM: 26) birincil betimsel çözümlemeye, kapsamı belirsiz 43 madde ise duyarlılık tablosuna alınmıştır. Kodlar ve otomatik çıkarılan madde sınırları kaynak sayfalarla araştırmacı tarafından doğrulanmamış, ikinci kodlayıcı çalışması yapılmamıştır; bu nedenle κ ve anlamlılık testi raporlanmamış, bulgular keşfedici tutulmuştur. TYMM örneklemi 150 sorunun altındadır. Çalışma 9. sınıfla sınırlandırıldığı için 10. sınıf eklenmemiştir. Bu sürüm gönderime hazır değildir; envanterin ve künye bilgilerinin insan tarafından doğrulanması gerekir.
 
 **Yazar:** [Ad Soyad]
 
@@ -11,13 +10,13 @@
 
 ## Öz
 
-Bu araştırma, 2018 Ortaöğretim Türk Dili ve Edebiyatı Dersi Öğretim Programı doğrultusunda hazırlanmış 9. sınıf ders kitabı ile Türkiye Yüzyılı Maarif Modeli (TYMM) doğrultusunda hazırlanmış 9. sınıf ders kitabındaki metin altı soruların, öğrenciden metinle nasıl bir ilişki kurmasını beklediğini karşılaştırmayı amaçlamaktadır. İnceleme, Philip Cam’ın soru kadranından uyarlanan iki eksenli bir kodlama çerçevesine dayanmaktadır: yanıtın metne dayanıp dayanmaması ve sorunun kapalı ya da açık uçlu olması. Bu eksenlerin kesişiminde K1 (metne dayalı-kapalı), K2 (metne dayalı-açık), K3 (metin dışı-kapalı) ve K4 (metin dışı-açık) olmak üzere dört kategori kullanılmaktadır. Araştırma, doküman incelemesine dayalı karşılaştırmalı içerik analizi olarak tasarlanmıştır. Analiz birimi, okuma metinlerinin ardından gelen ve metinle ilişki kuran her bir soru yönergesidir; çok bileşenli yönergeler bağımsız yanıt gerektiren alt maddelere ayrılacaktır. Hazırlık çalışmaları, metinle ilgisiz dil bilgisi ve yazma görevleri ile ünite sonu testleri kapsam dışında tutulacaktır. Kodlama yönergesi, uzman görüşü ve pilot uygulama sonrasında uygulanacak; her kitap kümesinden bağımsız seçilmiş maddelerin en az yüzde 25’i iki kodlayıcı tarafından kodlanacak ve Cohen’in kappa katsayısı raporlanacaktır. Bulgular tablosu, iki kitapta soru kadranlarının frekans ve yüzdelerini, program-kadran ilişkisinin istatistiksel sınamasını ve metin türüne göre dağılımları sunacaktır. Kodlama ve güvenirlik çalışması tamamlanmadan programlar arasında fark bulunduğu ya da bulunmadığı ileri sürülemez. Bu taslakta, analiz tamamlandığında yorumlamanın hangi ölçütlerle yapılacağı ve sonuçların hangi sınırlılıklar içinde değerlendirileceği açıklanmaktadır.
+Bu çalışma, 2018 programı ve Türkiye Yüzyılı Maarif Modeli (TYMM) doğrultusunda hazırlanmış iki 9. sınıf Türk dili ve edebiyatı ders kitabındaki metin altı soruların soru kadranlarına göre dağılımını karşılaştırmaktadır. Yanıt kaynağı (metne dayalı/metin ötesi) ve yanıt açıklığı (kapalı/açık) eksenlerine göre K1–K4 kodları kullanılmıştır. İlk taramada bulunan 229 maddenin 186'sı birincil betimsel çözümlemeye alınmıştır (2018: n = 160; TYMM: n = 26); 43 sınırda madde duyarlılık incelemesinde ayrıca tutulmuştur. Birincil kümede K1 oranı 2018 kitabında %77,5, TYMM kitabında %76,9'dur. K2+K4 açık madde oranı sırasıyla %20,6 ve %23,1 olarak bulunmuştur; K3 oranları %1,9 ve %0'dır. TYMM örnekleminin küçük ve hücre dağılımlarının seyrek olması, ayrıca maddelerin metinler içinde kümelenmesi nedeniyle çıkarımsal anlamlılık testi yapılmamış; sonuçlar betimsel ve keşfedici olarak yorumlanmıştır. Tasnif model destekli tek bir ön kodlama geçişidir; kaynak sayfalarla insan doğrulaması ve bağımsız ikinci kodlayıcı bulunmadığından sonuçlar nihai bulgu sayılamaz. TYMM kümesinin n = 26 olması da 150 madde eşiğini karşılamamaktadır; çalışma 9. sınıfla sınırlı tutulmuştur.
 
 **Anahtar kelimeler:** soru kadranı, metin altı sorular, eleştirel okuma, Türk dili ve edebiyatı, Türkiye Yüzyılı Maarif Modeli, ders kitabı
 
 ## Abstract
 
-This study aims to compare how post-reading questions in a ninth-grade Turkish Language and Literature textbook prepared for the 2018 curriculum and a textbook prepared for the Türkiye Yüzyılı Maarif Modeli (TYMM) invite students to engage with literary and informational texts. The analytical framework adapts Philip Cam’s question quadrant, organized along two dimensions: whether an answer must be grounded in the text and whether the question is closed or open. Their intersection yields four categories: K1 (text-dependent and closed), K2 (text-dependent and open), K3 (text-independent and closed), and K4 (text-independent and open). The study is designed as a comparative content analysis based on document analysis. The unit of analysis is each text-related prompt following a reading passage; compound prompts will be split when their subparts require distinct responses. Preparatory activities, language tasks unrelated to the passage, writing tasks, and end-of-unit tests will be excluded. After expert review and piloting, at least 25% of the items in each textbook set will be independently coded by a second coder, and Cohen’s kappa will be reported. The results section is structured to report frequencies and percentages by quadrant, the association between textbook set and quadrant, and distributions by text type. No difference between curricula can be claimed until coding, adjudication, and reliability analysis have been completed. Accordingly, this manuscript draft specifies the analytical and interpretive procedures while reserving empirical conclusions for the verified results.
+This study descriptively compares post-reading questions in two ninth-grade Turkish Language and Literature textbooks, one prepared for the 2018 curriculum and one for the Türkiye Yüzyılı Maarif Modeli (TYMM). The question quadrant classifies items by answer source (text-dependent or beyond-text) and response openness (closed or open), yielding K1–K4. A model-assisted first-pass screening identified 229 candidate items; 186 were retained for the primary descriptive analysis (2018: n = 160; TYMM: n = 26), while 43 borderline items were reserved for a sensitivity comparison. K1 accounted for 77.5% of the 2018 set and 76.9% of the TYMM set. The combined open-question share (K2+K4) was 20.6% in the 2018 textbook and 23.1% in the TYMM textbook. Because the TYMM set is small, expected cell counts are sparse, and items are clustered within texts, no inferential significance test was conducted. The codes have not been independently checked against all source pages, and no second coder was available; findings are therefore exploratory and must be verified before publication. The TYMM set also falls below the study plan’s 150-item threshold, but the analysis remains limited to ninth grade.
 
 **Keywords:** question quadrant, post-reading questions, critical reading, Turkish language and literature, Türkiye Yüzyılı Maarif Modeli, textbook
 
@@ -37,9 +36,7 @@ Bu ana soru üç alt soruyla incelenmektedir:
 
 1. Her kitap kümesinde K1, K2, K3 ve K4 kategorilerinin frekans ve yüzde dağılımları nasıldır?
 2. Soru kadranı dağılımı, 2018 programı ve TYMM kitap kümeleri arasında farklılaşmakta mıdır?
-3. [İsteğe bağlı] Dağılım metin türüne göre değişmekte midir?
-
-Araştırmanın sınanabilir beklentisi, TYMM kitabında metne dayalı açık (K2) ve metin dışı açık (K4) soruların toplam payının 2018 programı kitabına göre daha yüksek olacağıdır. Bu, doğrulanmış bir bulgu değil, analiz öncesi hipotezdir. Sonuç hipotezi desteklemese de çalışma, iki programın ders kitabına yansımasını görünür kılacaktır.
+Araştırmanın betimsel beklentisi, TYMM kitabında açık soruların (K2+K4) payının 2018 programı kitabına göre daha yüksek olmasıdır. Ön kodlamada gözlenen fark küçüktür; örneklem ve kodlama sınırlılıkları nedeniyle bu fark doğrulayıcı bir sonuç olarak yorumlanmayacaktır.
 
 Araştırmanın katkısı iki düzeydedir. İlk olarak, soru kadranını ders kitabındaki mevcut soruları sınıflandırmak için kullanır; böylece araç yalnızca yeni soru üretmek için değil, öğretim materyallerini incelemek için de gerekçelendirilmiş olur. İkinci olarak, ders kitabındaki soru dağılımını program değişikliğine dair doğrudan ve sınırları belirli bir kanıt olarak sunar. Bulgular, öğretmenlerin sınıf içi uygulamalarını veya öğrencilerin eleştirel düşünme düzeyini doğrudan ölçmez; bu ayrım çalışma boyunca korunacaktır.
 
@@ -93,9 +90,9 @@ Araştırma, doküman incelemesine dayalı karşılaştırmalı içerik analizi 
 
 ### 3.2. Veri kaynağını doğrulama ve kapsam taraması
 
-Her kitabın içindekiler bölümü ve metin sonrası bölümleri önce taranacak; ardından uygun görülen her bölümün sayfa görüntüsü ve metin içeriği karşılaştırılarak soru sınırları doğrulanacaktır. PDF metin çıkarımı tek başına yeterli kabul edilmeyecektir: tablo düzeni, madde numarası ve alt soru ayrımı metin katmanında kaybolabileceğinden, kaynak sayfa üzerinden gözle kontrol yapılacaktır. Bu işlem, bir kelime tablosundaki örneklerin ayrı sorular sanılması veya tek yönergenin birden çok maddeye bölünmesi gibi olası veri hatalarını azaltmayı amaçlar.
+İlk tarama, PDF’lerin metin katmanından soru yönergelerini çıkaran bir işlemle yapılmıştır. Bu işlem 2018 kitabında 182, TYMM kitabında 47 olmak üzere 229 satır üretmiştir. Metin katmanı sayfa düzenini, alt madde sınırlarını ve bazı yönerge devamlarını hatalı aktarabileceğinden, bu sayılar doğrulanmış nihai madde sayıları değildir. Kaynak sayfaların tümü henüz insan tarafından tek tek kontrol edilmemiştir.
 
-İki kitapta da belirtilen ölçütleri karşılayan maddelerin tamamı inceleneceğinden, örnekleme birimi kitap değil, kitap içindeki uygun soru maddeleridir. Araştırma planı, kitap kümelerinden herhangi birinde analize alınabilir soru sayısı 150’nin altındaysa 10. sınıf materyalinin de eklenmesini öngörmektedir. Kullanıcı kararıyla mevcut çalışma 9. sınıf kitaplarıyla sınırlandırılmış, 10. sınıf kitapları eklenmemiştir. Nihai sayımda bu eşik aşılmazsa planın örneklem genişletme koşulundan sapıldığı açıkça belirtilmeli; bulgular daha dar kapsamın sınırları içinde yorumlanmalıdır. Bu kararın gerekçesi, sayım sonuçlarına bakılarak sonradan oluşturulmuş gibi sunulmamalıdır.
+Ön kodlama tablosunda `Aday` olarak işaretlenen 186 madde (2018: 160; TYMM: 26) birincil betimsel çözümlemeye alınmış; kapsamı belirsiz 43 `Sınırda` madde birincil tablodan çıkarılarak duyarlılık karşılaştırmasında ayrıca tutulmuştur. Bu ayırım otomatik ön tarama önerisidir ve araştırmacı tarafından doğrulanmalıdır. Araştırma planı, bir kitap kümesindeki uygun soru sayısı 150’nin altında kaldığında 10. sınıf materyalinin eklenmesini öngörmektedir. Çalışma 9. sınıfla sınırlandırılmış; TYMM birincil kümesi bu eşiği karşılamadığı hâlde 10. sınıf eklenmemiştir. Bu sapma, sonuçların kapsamını daraltmaktadır.
 
 ### 3.3. Dokümanlar ve kapsam
 
@@ -104,35 +101,25 @@ Her kitabın içindekiler bölümü ve metin sonrası bölümleri önce taranaca
 1. İfakat Yücel, Mahmut Türkyılmaz ve Selim Sağır tarafından hazırlanan, 2018 Ortaöğretim Türk Dili ve Edebiyatı Dersi Öğretim Programı çerçevesindeki 9. sınıf ders kitabı (Yücel, Türkyılmaz ve Sağır, t.y.).
 2. Mustafa Metin, Ercan Çümen, Özlem Aydın, Selim Kıtır ve Şahika Bayraktar Coşkun tarafından hazırlanan, TYMM çerçevesindeki 9. sınıf Türk Dili ve Edebiyatı ders kitabı (Metin ve ark., 2026). İncelenen PDF’nin künyesinde Talim ve Terbiye Kurulu Başkanlığının 17.07.2024 tarihli kabul bilgisi yer almakta; baskı bilgisi 2026 olarak görünmektedir.
 
-İnceleme kapsamı, her iki kitapta okuma metninin ardından sunulan ve ilgili metinle ilişki kuran soru yönergelerinin tamamıdır. Bir kitapta “Metni Anlama ve Çözümleme”, diğerinde “Okuma Sonrası” gibi farklı bölüm adları bulunması, soru kapsamını tek başına belirlemeyecektir; kapsam, madde içeriği ve araştırma sorusuyla ilişkisine göre tanımlanacaktır.
+İnceleme kapsamı, her iki kitapta okuma metninin ardından sunulan ve ilgili metinle ilişki kurduğu düşünülen soru yönergeleridir. Bir kitapta “Metni Anlama ve Çözümleme”, diğerinde “Okuma Sonrası” gibi farklı bölüm adları bulunması, soru kapsamını tek başına belirlememiştir; ön taramada madde içeriği ve araştırma sorusuyla ilişkisi esas alınmıştır.
 
-Kapsam dışı bırakılacak içerikler şunlardır: metin öncesi hazırlık soruları; metinle bağlantısı bulunmayan bağımsız dil bilgisi veya yazım çalışmaları; yalnızca yazma ürünü oluşturmayı isteyen görevler; ünite sonu ölçme testleri; metin altı olmayan genel etkinlikler. Buna karşılık, bir metindeki sözcük seçimi, anlatım, imge, noktalama veya dil özelliğini sorgulayan ve yanıtı o metne dayanması gereken maddeler kapsama alınacaktır. Birden fazla soru içeren yönergeler, öğrencinin her birine ayrı yanıt vermesi gerekiyorsa alt maddelere ayrılacaktır.
+Birincil kapsam dışında tutulan içerikler metin öncesi hazırlık soruları, metinle bağlantısı bulunmayan bağımsız dil bilgisi/yazım çalışmaları, yalnızca yazma ürünü oluşturmayı isteyen görevler, ünite sonu testleri ve metin altı olmayan genel etkinliklerdir. Sınırda görülen 43 yönerge, özellikle bağımsız dil/ yazım, dış kaynak veya üretim boyutu taşıyan görevleri içerdiğinden ana dağılıma katılmamış; bunların dahil edilmesiyle oluşan sayımlar ayrıca gösterilmiştir. Bu seçim henüz araştırmacı doğrulamasından geçmemiştir.
 
 Depoda “2018” ibaresi taşıyan ayrı bir PDF de bulunmaktadır. Bu dosyanın başlık ve künye bilgileri TYMM kitabıyla örtüştüğünden, 2018 programı veri kümesi olarak kullanılmamıştır. Sürüm adından hareketle kaynak belirlemek yerine, kitap künyesi ve içerik doğrulanarak `eski9.pdf` 2018 programı kitabı, `tymm9snf.pdf` TYMM kitabı olarak eşleştirilmiştir. Bu kaynak doğrulaması, yeniden üretilebilirlik açısından önemlidir.
 
 ### 3.4. Analiz birimi ve kodlama süreci
 
-Analiz birimi, kapsama alınan her bir soru maddesidir. Her kayıt için kitap kümesi, ünite/tema, metin adı, metin türü, basılı sayfa numarası, soru metni, kadran kodu ve gerekli durumlarda kısa karar notu kaydedilecektir. Birden fazla soruya ayrılan maddeler ayrı satırlarda tutulacak; aynı maddenin farklı kadranlara girmesine yol açacak birleşik kodlama yapılmayacaktır.
+Analiz birimi, ilk taramada çıkarılan her bir numaralı soru yönergesidir. Envanterde kitap kümesi, basılı sayfa, ünite/tema, metin başlığı, metin türü, kaynak madde işareti, kısa parafraz, kapsam önerisi, kadran kodu ve kodlama gerekçesi tutulmuştur. Bu sürümde 229 yönerge, metin katmanından alınan ifadeler üzerinden model destekli tek bir ön kodlama geçişiyle K1–K4'e atanmıştır. Kodlamalar, her maddenin nihai bilişsel niteliğini veya öğrenci yanıtlarının gerçek açıklığını kanıtlayan insan değerlendirmesi değildir; kaynak PDF sayfalarında bağımsız biçimde doğrulanmaları gerekir.
 
-Kodlama tablosundaki her değişken için değer aralıkları da tanımlanacaktır. “Program” değişkeni iki değer alır (2018, TYMM); “metin türü” kitapta verilen tür etiketi esas alınarak kaydedilir ve kitaplar arasında örtüşmeyen tür adları analizden önce ortaklaştırılır. “Soru_ID” her analiz birimi için tekil olacak biçimde atanır. Böylece bir soru maddesinin sayfa veya metin bilgisi kaybolmadan frekans analizine aktarılması ve kod kararlarının kaynağa geri dönülerek denetlenmesi mümkün olur.
+Kod kararlarında yanıt metinde açıkça bulunuyor ve sınırlı bir yanıt bekleniyorsa K1; metinsel ipuçlarından yorum, çıkarım veya gerekçeli değerlendirme gerekiyorsa K2 kullanılmıştır. Metin dışı bir kaynaktan tekil bilgi veya kural isteyen yönergeler K3; kişisel deneyim, güncel yaşam ya da birden çok savunulabilir yanıt içeren metin ötesi tartışmalar K4 olarak tasnif edilmiştir. Birleşik yönergeler mevcut envanterde her zaman alt maddelere ayrılmamıştır; bu tür satırlarda baskın yanıt hareketi esas alınmış ve bölme gereksinimi araştırmacı kontrolü için not edilmiştir.
 
-Metin türlerini birleştirme kararı, sonuçlar görülmeden verilecektir. Örneğin bir kitapta kullanılan “anı”, diğerinde kullanılan “otobiyografi” etiketi aynı kategoriye otomatik olarak alınmayacak; araştırma amacı ve kitap içi sınıflandırma dikkate alınarak karar kuralı kod kitabında açıklanacaktır. Belirsizlik hâlinde hem özgün etiket hem analizde kullanılan ortak kategori veri tablosunda saklanacaktır. Bu yaklaşım, veri sadeleştirilirken özgün doküman bilgisinin kaybolmasını önler.
-
-İlk kod kitabı araştırmacı tarafından hazırlanacak ve alan uzmanı görüşüne sunulacaktır. Uzman değerlendirmesinde özellikle şu sınırlar kontrol edilecektir: K1-K2 için “metinde açık bilgi / metinden çıkarım”; K2-K4 için “metinsel kanıt / metin ötesi tartışma”; K3-K4 için “tek doğru dış bilgi / birden çok savunulabilir görüş”. Uzman görüşü sonrasında belirsiz kurallar netleştirilecek ve kapsam dışı 20–30 soru maddesi üzerinde pilot kodlama yapılacaktır. Pilot maddeler nihai karşılaştırma verisine eklenmeyecektir.
-
-Son veri kümesindeki her kitap grubundan bağımsız biçimde seçilen maddelerin en az yüzde 25’i ikinci bir kodlayıcı tarafından kodlanacaktır. Kodlayıcılar ilk aşamada birbirlerinin kararlarını görmeyecektir. Cohen’in kappa katsayısı, nominal kategorilerde şansa bağlı uyuşmayı hesaba katan bir uyum ölçüsü olarak raporlanacaktır (Cohen, 1960). Ham uyum oranı ve kappa birlikte sunulacak; kappa için önceden belirlenen hedef **κ ≥ .70** olacaktır. Bu eşik evrensel bir geçerlik garantisi olarak değil, araştırmanın önceden belirlenmiş uygulama ölçütü olarak kullanılacaktır. Hedefin altında kalan kodlarda anlaşmazlık örüntüleri incelenecek, karar kuralları gözden geçirilecek ve gereken maddeler yeniden kodlanacaktır. İlk bağımsız uyum katsayısı ile uzlaşma sonrası nihai kodlar birbirinden ayrı raporlanacaktır.
-
-İkinci kodlayıcıyla çalışma yapılmamışsa, kappa hesaplanmış gibi gösterilmeyecek ve tek araştırmacı kodlaması açık bir sınırlılık olarak belirtilecektir.
+Kod gerekçeleri envanterde her satırın yanında verilmiştir. Kadranlar birbirini dışlayan nominal kategorilerdir; ancak bu ilk tasnifte alan uzmanı incelemesi, pilot kodlama veya ikinci bağımsız kodlayıcı uygulaması yapılmamıştır. Dolayısıyla Cohen’in kappa katsayısı, ham kodlayıcı uyumu ve uzlaşma sonrası nihai kodlar mevcut değildir. Makale bu durumu açıkça raporlamakta; kodlama güvenirliğini sağlanmış gibi göstermemektedir.
 
 ### 3.5. Veri analizi
 
-Her kitap kümesi için K1–K4 frekansları ve toplam soru sayısına göre yüzdeler hesaplanacaktır. Temel karşılaştırma, kitap kümesi ile kadran kategorisinin çapraz tablosu üzerinden yapılacaktır. Beklenen hücre frekansları yeterliyse Pearson ki-kare bağımsızlık testi; düşük beklenen frekanslarda uygun kesin test veya Monte Carlo yaklaşımı kullanılacaktır. İstatistiksel sınamayla birlikte Cramér’in V etki büyüklüğü ve yorumlanabilir olduğunda düzeltilmiş standart artıklar raporlanacaktır. Anlamlılık düzeyi analiz öncesinde α = .05 olarak belirlenecektir.
+Birincil kümede her kitap için K1–K4 frekansları ve kitap içi yüzdeler hesaplanmıştır. `Sınırda` maddeler dışarıda bırakılarak ve ardından tüm 229 satır dahil edilerek iki ayrı betimsel dağılım oluşturulmuştur. Yüzdeler bir ondalık basamakla gösterilmiştir.
 
-Metin türüne göre analiz, tür sınıflarının iki kitapta karşılaştırılabilir biçimde temsil edilmesi ve hücre frekanslarının uygun olması koşuluna bağlı ikincil analizdir. Bu koşullar sağlanmıyorsa tür tablosu yalnızca betimsel olarak verilecek, küçük hücrelerden çıkarım yapılmayacaktır. Soru maddeleri metinler içinde kümelendiğinden, madde düzeyindeki ki-kare sonucu tek başına bağımsız gözlemler varsayımını garanti etmez. Bu nedenle ana bulgu frekans-yüzde dağılımı olarak sunulacak; ki-kare sonucu keşfedici kabul edilecek ve metin başına kümelenme sınırlılığı açıkça tartışılacaktır. Mümkün olması hâlinde, metin düzeyinde yeniden örnekleme veya kümelenmeyi dikkate alan ek bir duyarlılık analizi yapılacaktır.
-
-Analiz dosyasında her kategori için hem ham sayı hem kitap içi yüzde verilecek; yüzdeler bir ondalık basamakla gösterilecektir. İki kitap arasındaki ham soru sayıları farklı olabileceğinden, yorumlarda oranlar ve yüzde puan farkları esas alınacaktır. Ki-kare anlamlı olsa bile hangi kadranın farkı taşıdığı, hücre artıklarının yönü ve etki büyüklüğüyle desteklenmeden yorumlanmayacaktır. Çoklu alt analiz yapılması durumunda, keşfedici sonuçlar ana araştırma sorusunun doğrulayıcı testi gibi sunulmayacaktır.
-
-Kodlama değişkenleri nominal olduğundan Cohen’in kappa katsayısı uygun temel güvenirlik ölçüsüdür. Her bir madde tek bir kadrana atanır; tek kategorili, tüm kodlayıcıların aynı kodu verdiği örneklemde kappa hesaplanamayacağı veya yanıltıcı olabileceği için bu durum varsa raporlanacak ve kategori dağılımı ile ham uyum birlikte gösterilecektir. Kappa, yüksek ham uyuma rağmen sınıf dengesizliğinden etkilenebileceğinden, tek başına kodlama kalitesinin tüm kanıtı olarak kabul edilmeyecektir.
+Birincil 2 × 4 çapraz tabloda TYMM kümesi küçüktür, K3 hücresi boştur ve sekiz hücrenin dördünün beklenen frekansı beşin altındadır. Buna ek olarak soru maddeleri metinler içinde kümelenmiştir. Bu nedenle Pearson ki-kare testi, Cramér’in V değeri veya p değeri raporlanmamış; gözlenen dağılımlar yalnızca betimsel olarak karşılaştırılmıştır. Bu seçim, fark bulunmadığının istatistiksel kanıtı değildir. Metin türü karşılaştırması da mevcut ön kodlama ve dengesiz örneklem nedeniyle yapılmamıştır.
 
 ### 3.6. Araştırma etiği ve veri sunumu
 
@@ -140,82 +127,84 @@ Kodlama değişkenleri nominal olduğundan Cohen’in kappa katsayısı uygun te
 
 ## 4. Bulgular
 
-> **Bu bölüm, soru kümesi son kodlamadan geçirilip güvenirlik analizi tamamlandıktan sonra doldurulacaktır. Aşağıdaki köşeli alanlar gerçek veriyle değiştirilmeden bulgu veya sonuç olarak kullanılmamalıdır.**
+> **Ön bulgular uyarısı:** Aşağıdaki sayılar model destekli ilk kodlamadan hesaplanmıştır. Kaynak sayfalar insan tarafından doğrulanmadan ve kapsam kararları kesinleştirilmeden nihai araştırma bulgusu olarak kullanılmamalıdır.
 
 ### 4.1. Veri kümesinin kapsamı
 
-İlk taramada 2018 programı kitabında [n] metin sonrası soru maddesi belirlenmiş; kapsam dışı ölçütleri uygulandıktan sonra [n] madde analize alınmıştır. TYMM kitabında ilk taramada belirlenen [n] maddeden [n]’si kapsam ölçütlerini karşılamıştır. Birden fazla bağımsız yanıt gerektiren [n] yönerge alt maddelere ayrılmıştır. Analiz edilen metin sayısı ve metin türlerinin dağılımı Tablo 1’de sunulmaktadır.
+İlk tarama 2018 kitabında 182, TYMM kitabında 47 yönerge olmak üzere 229 satır üretmiştir. Bunların sırasıyla 160 ve 26’sı birincil analiz için `Aday`, 22 ve 21’i kapsamı belirsiz `Sınırda` olarak işaretlenmiştir. Böylece birincil betimsel küme 186 yönergeden oluşmuştur. Sınırda yönergeler silinmemiş, kapsam kararının sonuçlara etkisini göstermek üzere ayrı tutulmuştur. Bu sayılar metin katmanından otomatik çıkarılan satır sayılarıdır ve sayfa düzeyinde insan doğrulaması gerektirir.
 
-**Tablo 1. Veri kümesinin kapsamı**
+**Tablo 1. İlk tarama ve birincil çözümleme kapsamı**
 
-| Gösterge | 2018 programı kitabı | TYMM kitabı |
-|---|---:|---:|
-| Taranan soru maddesi | [n] | [n] |
-| Kapsam dışı bırakılan madde | [n] | [n] |
-| Analize alınan soru maddesi | [n] | [n] |
-| İncelenen metin sayısı | [n] | [n] |
-| Metin türü sayısı | [n] | [n] |
+| Gösterge | 2018 kitabı | TYMM kitabı | Toplam |
+|---|---:|---:|---:|
+| İlk taramada çıkarılan satır | 182 | 47 | 229 |
+| Birincil analiz için “Aday” | 160 | 26 | 186 |
+| Duyarlılık çözümlemesi için “Sınırda” | 22 | 21 | 43 |
+
+Birincil kümede 2018 kitabı planın 150 madde eşiğini aşarken TYMM kümesi bu eşiğin oldukça altındadır. Çalışmanın 9. sınıfla sınırlı tutulması nedeniyle 10. sınıf materyali eklenmemiştir; TYMM sonuçları bu nedenle daha dar ve dengesiz bir örnekleme dayanır.
 
 ### 4.2. Kadran dağılımı ve programlar arası karşılaştırma
 
-Her iki kitap kümesindeki K1–K4 dağılımı Tablo 2’de verilecektir. Yüzdeler, ilgili kitapta analize alınan toplam soru sayısı üzerinden hesaplanacaktır; bu nedenle kitapların ham soru sayıları farklıysa yalnızca frekans karşılaştırması yapılmayacaktır.
+Birincil kümede K1 oranları birbirine yakındır (2018: %77,5; TYMM: %76,9). K2 oranı 2018 kitabında %16,9, TYMM kitabında %15,4’tür. K4 payı TYMM’de daha yüksek görünmekle birlikte (2018: %3,8; TYMM: %7,7), TYMM’deki iki K4 maddesi bu oranı belirlemektedir. K3, 2018 kitabında üç maddeyle (%1,9) temsil edilmiş, TYMM birincil kümesinde hiç görülmemiştir.
 
-**Tablo 2. Soru maddelerinin kadranlara göre dağılımı**
+**Tablo 2. Birincil kümedeki soru maddelerinin kadranlara göre dağılımı**
 
 | Kadran | 2018 n | 2018 % | TYMM n | TYMM % |
 |---|---:|---:|---:|---:|
-| K1 – Metne dayalı, kapalı | [n] | [%] | [n] | [%] |
-| K2 – Metne dayalı, açık | [n] | [%] | [n] | [%] |
-| K3 – Metin ötesi, kapalı | [n] | [%] | [n] | [%] |
-| K4 – Metin ötesi, açık | [n] | [%] | [n] | [%] |
-| **Toplam** | **[n]** | **100** | **[n]** | **100** |
+| K1 – Metne dayalı, kapalı | 124 | 77,5 | 20 | 76,9 |
+| K2 – Metne dayalı, açık | 27 | 16,9 | 4 | 15,4 |
+| K3 – Metin ötesi, kapalı | 3 | 1,9 | 0 | 0,0 |
+| K4 – Metin ötesi, açık | 6 | 3,8 | 2 | 7,7 |
+| **Toplam** | **160** | **100,0** | **26** | **100,0** |
 
-Kitap kümesi ile kadran arasındaki ilişki [Pearson ki-kare / uygun kesin test] ile sınanmıştır: [test istatistiği], sd = [ ], p = [ ], Cramér’in V = [ ]. Bu sonuç, [ilişki bulundu / anlamlı ilişki bulunmadı] biçiminde raporlanacaktır. Anlamlı bir ilişki saptanırsa farkın hangi hücrelerden kaynaklandığı düzeltilmiş standart artıklar ve yüzde farklarıyla açıklanacak; yalnızca p değeri üzerinden yorum yapılmayacaktır. Açık soruların toplam payı ayrıca K2+K4, kapalı soruların payı K1+K3 olarak betimsel biçimde karşılaştırılacaktır.
+K2 ve K4 birlikte ele alındığında açık yanıt alanı 2018 kitabında 33/160 (%20,6), TYMM kitabında 6/26 (%23,1) düzeyindedir; gözlenen fark 2,5 yüzde puandır. Örneklem büyüklüğü, boş K3 hücresi ve beklenen frekansların seyrekliği nedeniyle anlamlılık testi yapılmamıştır. Bu nedenle oranlardaki fark, programlar arasında istatistiksel olarak doğrulanmış bir değişim olarak yorumlanamaz.
 
-**Şekil 1.** 2018 programı ve TYMM kitaplarında K1–K4 dağılımı (frekans ve yüzde).
+**Şekil 1.** Birincil analiz kümesinde 2018 ve TYMM kitaplarının K1–K4 dağılımı (frekans ve yüzde).
 
-### 4.3. Metin türü ve örnek soru biçimleri
+### 4.3. Sınırda maddeler için duyarlılık çözümlemesi
 
-Metin türüne göre analiz, örneklem ve hücre koşulları uygunsa Tablo 3’te sunulacaktır. Türler arasındaki kitap farkı, yalnızca soru kadranlarıyla açıklanmayacak; her türün kitaplarda kaç metin ve kaç soru ile temsil edildiği de gösterilecektir.
+43 sınırda maddenin de analize katıldığı duyarlılık tablosunda dağılım değişmektedir. Bu eklemeyle K3 oranı, özellikle TYMM kitabında yükselmekte; açık soru payındaki betimsel yön birincil tablodakinin tersine dönmektedir. Bu durum, birincil sonuçların kapsam kararına duyarlı olduğunu göstermektedir.
 
-**Tablo 3. Metin türü × kadran dağılımı**
+**Tablo 3. Sınırda maddeler dahil edildiğinde kadran dağılımı**
 
-| Metin türü | Kitap kümesi | Metin sayısı | Soru sayısı | K1 % | K2 % | K3 % | K4 % |
-|---|---|---:|---:|---:|---:|---:|---:|
-| Şiir | 2018 / TYMM | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] |
-| Hikâye/roman | 2018 / TYMM | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] |
-| Bilgilendirici türler | 2018 / TYMM | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] |
-| Diğer | 2018 / TYMM | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] |
+| Kadran | 2018 n | 2018 % | TYMM n | TYMM % |
+|---|---:|---:|---:|---:|
+| K1 – Metne dayalı, kapalı | 134 | 73,6 | 34 | 72,3 |
+| K2 – Metne dayalı, açık | 33 | 18,1 | 4 | 8,5 |
+| K3 – Metin ötesi, kapalı | 9 | 4,9 | 6 | 12,8 |
+| K4 – Metin ötesi, açık | 6 | 3,3 | 3 | 6,4 |
+| **Toplam** | **182** | **100,0** | **47** | **100,0** |
 
-Kadranların nasıl işlediğini göstermek amacıyla, kaynak kitaptaki soruları yeniden üretmeyen kısa ve temsili örnekler sunulabilir. Örneğin, “olayın geçtiği yeri bulma” türündeki bir yönerge K1’e; “yazar bu mekânı seçerek neyi vurguluyor olabilir?” biçiminde metinsel kanıt isteyen bir yorum K2’ye; edebî akımın dış kaynaktan tek yanıtla belirlenmesi K3’e; “mekân bireyin yaşamını ne ölçüde belirler?” gibi genel ve birden fazla savunulabilir yanıtı olan tartışma K4’e örneklenebilir. Bunlar kitaplardan alınmış soru alıntıları değil, kategori sınırlarını açıklamak için oluşturulmuş örneklerdir.
+Tüm satırlar hesaba katıldığında K2+K4 payı 2018 kitabında %21,4 (39/182), TYMM kitabında %14,9 (7/47) olur. Bu, birincil kümedeki %20,6 ve %23,1 karşılaştırmasından farklı bir örüntüdür. Sınırda etiketli görevlerin dahil edilme biçimi bu nedenle tali bir teknik karar değil, karşılaştırmanın yönünü etkileyebilecek bir kapsam kararıdır.
 
-K1 ve K3 türündeki maddelerin nasıl açık uçlu sorulara dönüştürülebileceğini göstermek üzere, kodlama tamamlandığında kaynak kitaptan 3–4 temsilî madde seçilecek ve soru metinleri aynen aktarılmadan özetlenecektir. Dönüşüm, her madde için K2 ve K4 yönünde ayrı bir örnek sunacaktır.
+### 4.4. Soru dönüştürme örnekleri
 
-**Tablo 4. Kapalı sorular için metin temelli soru dönüştürme örnekleri**
+Kadran, bir metin çevresindeki soru dizisini çeşitlendirmek için de kullanılabilir. Aşağıdaki örnekler kitaplardan aynen alınmış sorular değil, envanterdeki kısa konu özetlerinden hareketle oluşturulmuş yeni soru tasarımlarıdır.
 
-| Kitap / basılı sayfa | Kaynak sorunun kısa özeti | Önerilen K2 karşılığı | Önerilen K4 karşılığı |
+**Tablo 4. Envanter konularından hareketle oluşturulan yeni soru örnekleri**
+
+| Kitap / sayfa | Envanter maddesinin kısa özeti | K2 için yeni örnek | K4 için yeni örnek |
 |---|---|---|---|
-| 2018 / [s.] | [K1 veya K3 maddesinin telifli soru metnini yinelemeden özeti] | [Metne dayalı çıkarım isteyen yeni soru] | [Metnin açtığı genel tartışmayı soran yeni soru] |
-| TYMM / [s.] | [K1 veya K3 maddesinin telifli soru metnini yinelemeden özeti] | [Metne dayalı çıkarım isteyen yeni soru] | [Metnin açtığı genel tartışmayı soran yeni soru] |
-| [Kitap] / [s.] | [K1 veya K3 maddesinin telifli soru metnini yinelemeden özeti] | [Metne dayalı çıkarım isteyen yeni soru] | [Metnin açtığı genel tartışmayı soran yeni soru] |
+| 2018 / 16 | Edebiyat metninin ana ve yardımcı düşüncelerini belirleme | Yazarın ana düşüncesini destekleyen iki metin ayrıntısını seçip bu ayrıntıların düşünceyi nasıl güçlendirdiğini açıklama | Günümüzde edebiyatın toplumsal yaşamı yansıtma biçimini güncel bir örnekle tartışma |
+| TYMM / 264 | Bir eleştiri yazısının içerik ve yapı özelliklerini tanıma | Eleştirmenin anlatım tarzına ilişkin görüşünü metindeki örneklerle ilişkilendirme | Bir öykünün etkisinde konunun mu anlatım biçiminin mi daha belirleyici olduğunu gerekçeli biçimde tartışma |
 
-### 4.4. Kodlayıcılar arası uyum
+### 4.5. Kodlama ve güvenirlik durumu
 
-İki kodlayıcının bağımsız biçimde değerlendirdiği [n] maddede ham uyum [%] bulunmuş; Cohen’in kappa katsayısı κ = [ ], %95 güven aralığı [ , ] olarak hesaplanmıştır. Kategori bazında en fazla anlaşmazlık [K1/K2, K2/K4 vb.] sınırında görülmüştür. Anlaşmazlıkların gerekçeleri [kısa açıklama] olarak kaydedilmiş, nihai kodlama önceden belirtilen uzlaşma süreciyle oluşturulmuştur. Pilot kodlama ve nihai örneklem sonuçları birbirine karıştırılmadan raporlanacaktır.
+Bu sürümde yalnızca model destekli bir ilk tasnif bulunmaktadır. Bağımsız ikinci kodlayıcı, kaynak sayfalarla sistematik insan doğrulaması ve kodlayıcılar arası uyum hesabı yapılmadığından ham uyum ve Cohen’in κ katsayısı raporlanmamıştır. Bu nedenle tablo hücreleri nihai ve yayınlanabilir kodlar olarak değil, araştırmacının denetlemesi gereken ön bulgular olarak değerlendirilmelidir.
 
 ## 5. Tartışma
 
-Tartışmanın ilk amacı, kadran dağılımındaki gözlenen farkın büyüklüğünü ve niteliğini açıklamaktır. TYMM kitabında K2 ve K4 oranları daha yüksek bulunursa bu sonuç, kitabın öğrenciyi yalnızca metindeki bilgiyi bulmaya değil, metin kanıtıyla yorum yapmaya ve metnin açtığı meseleleri tartışmaya daha sık davet ettiği yönünde yorumlanabilir. Böyle bir yorum, “TYMM eleştirel düşünmeyi kesin olarak artırmıştır” biçiminde genişletilmemelidir. İncelenen şey öğrenci başarısı değil, ders kitabında sunulan soru yönergeleridir.
+Birincil kümede K1 oranı her iki kitapta da yaklaşık %77’dir (2018: %77,5; TYMM: %76,9); ilk taramada metinde sınırlı yanıtla bulunabilecek yönergeler baskındır. Açık soruların toplam payı TYMM’de yalnızca 2,5 yüzde puan daha yüksek görünürken K2 oranı 1,5 puan düşmüş, K4 oranı ise 3,9 puan yükselmiştir. Dolayısıyla olası değişim, metne dayalı açık yorumların artışından çok, metin ötesi açık tartışmaların sınırlı sayıda artmasıyla ilişkilidir. TYMM’deki iki K4 maddesi nedeniyle bu oran örneklem büyüklüğüne özellikle duyarlıdır.
 
-Dağılımda anlamlı fark bulunmaması veya K1/K3’ün yüksek kalması da öğretim programının hedeflerinin geçersiz olduğu anlamına gelmez. Program hedeflerinin ders kitabına aktarımı; seçilen metinler, ünite düzeni, yazar tercihleri, ölçme geleneği ve sayfa sınırlılıkları gibi birden fazla etkene bağlıdır. Ayrıca iki kitapta metin türü ve metin sayısı aynı olmayabilir. Bu nedenle soru dağılımı farkı program değişikliğinin tek ve doğrudan sonucu olarak değil, iki belirli ders kitabının karşılaştırmalı özelliği olarak ele alınmalıdır.
+Bu farklar anlamlılık testiyle sınanmamıştır. TYMM örneklemi 26 maddeyle sınırlıdır, K3 hücresi boştur ve beklenen hücre frekanslarının çoğu düşüktür. Bu nedenle sonuçlar, “TYMM açık soruları artırdı” şeklinde doğrulayıcı bir savı desteklemez. Ayrıca 43 sınırda maddenin dahil edildiği duyarlılık tablosunda açık soru payının yönü değişmektedir (2018: %21,4; TYMM: %14,9). Bu değişim, kapsam kararının kod dağılımına etkisini ve insan doğrulamasının önemini göstermektedir.
 
-Bu noktada araştırma sonucu, önceki ders kitabı incelemeleriyle farklılık ve ortaklıkları bakımından tartışılmalıdır. Bloom taksonomisine dayanan çalışmalar, soruların bilişsel işlem basamaklarına odaklanır; eleştirel düşünme incelemeleri ise soruların ve metinlerin eleştirel düşünme göstergelerini ne ölçüde desteklediğini sorgular. Kadran analizi bu değerlendirmelere yanıt kaynağı ve yanıt açıklığı boyutlarını ekler. Sonuçlar başka çerçevelerdeki bulgularla karşılaştırılırken, aynı kavramları ölçtükleri varsayılmamalı; farklı sınıflama sistemlerinin araştırma soruları ve kod kararları açıkça belirtilmelidir.
+Bu bulgular, önceki ders kitabı incelemeleriyle karşılaştırılırken aynı ölçüm çerçevelerini kullandıkları varsayılmamalıdır. Bloom taksonomisine dayanan çalışmalar bilişsel süreçlere, eleştirel düşünme incelemeleri ise belirli düşünme göstergelerine odaklanır; soru kadranı yanıt kaynağı ve açıklığı sınıflandırır. İnsan doğrulaması ve sağlam bir karşılaştırmalı örneklem tamamlanmadan, bu ön frekanslar literatürdeki sonuçlarla doğrudan eşdeğer kabul edilmemelidir.
 
 Kadran sonuçları, soru türü ile düşünme düzeyini özdeşleştirmez. K4 sorularının varlığı, öğrencilerin görüşlerini kanıtla tartıştığını; K1 sorularının varlığı ise öğretimin ezbere indirgendiğini tek başına göstermez. Soruların sınıfta nasıl kullanıldığı, öğretmenin takip soruları, öğrencilerin yanıtlarına verilen geri bildirim ve öğrenme çıktıları bu çalışmanın dışında kalmaktadır. İleriki araştırmalarda ders gözlemi, öğrenci yanıtları veya öğretmen görüşmeleriyle ders kitabı analizinin birlikte yürütülmesi, soru potansiyeli ile gerçek sınıf uygulaması arasındaki farkı açıklayabilir.
 
 Örnek madde dönüşümleri, kitap yazarları ve öğretmenler için uygulanabilir bir tasarım ilkesi sunabilir: metinde doğrudan yanıtı bulunan sorular, aynı metin üzerinde kanıtlı çıkarım sorularıyla; metin türü ya da akım bilgisi isteyen kapalı sorular ise metnin açtığı genel meseleleri tartışmaya davet eden sorularla tamamlanabilir. Bu öneri, K1 ve K3’ün kaldırılmasını değil, her metin çevresinde farklı kadranların dengeli ve amaçlı biçimde temsil edilmesini hedefler.
 
-Kadranların dağılımı, metin türleriyle birlikte ele alındığında daha incelikli bir yorum yapılabilir. Örneğin anlatmaya bağlı metinler, olay, kişi, zaman ve mekânı belirleme sorularına elverişli olabilir; bu durum K1 payını yükseltebilir. Aynı metinler anlatıcının güvenilirliği, karakterin seçimi veya çatışmanın etik boyutu üzerine sorularla K2 ve K4’e de kapı açabilir. Şiir sorularında imge ve söyleyişin yorumlanması metinsel kanıta dayalı açıklığı; şiirin çağırdığı toplumsal veya evrensel meselelerin tartışılması ise metin ötesi açıklığı öne çıkarabilir. Bu olasılıklar, sonuç tablosunu açıklamak için kullanılabilecek yorum yollarıdır; gerçek dağılım ortaya çıkmadan iki kitap için bulgu gibi ileri sürülmemelidir.
+Metin türüne göre dağılım bu ön analizde karşılaştırılmadığından, şiir, anlatı veya bilgilendirici türlerin gözlenen genel örüntüye katkısı belirlenememektedir. Tür temelli yorum, metin türü etiketleri kaynak sayfalarla doğrulanıp iki kitapta ortaklaştırıldıktan sonra yürütülecek ayrı bir analiz gerektirir.
 
 Uygulamaya dönük önerilerin de kategori sayısından çok soru dizisinin bütünlüğüne odaklanması gerekir. Bir metin çevresinde önce açık bilgiyi bulduran, ardından metinsel ayrıntıdan çıkarım yaptıran ve son olarak metnin açtığı tartışmayı öğrencinin deneyim ve gerekçeleriyle ilişkilendiren bir sıra tasarlanabilir. Böyle bir sıra, her soruyu açık uçlu hâle getirmeyi değil, farklı soru türlerinin birbirini tamamlamasını hedefler. Öğretmenler benzer bir dönüşümü ders kitabındaki mevcut maddelere uygulayabilir; ancak K3 türündeki dış bilgi sorularını da kaynak değerlendirme ve bilginin doğruluğunu kontrol etme amacıyla koruyabilir.
 
@@ -223,23 +212,23 @@ Uygulamaya dönük önerilerin de kategori sayısından çok soru dizisinin büt
 
 Bu çalışma tek sınıf düzeyini, tek ders alanını ve iki ders kitabını kapsar. Kitaplar aynı metinleri, tür dağılımlarını, yazarları veya yayınevi süreçlerini paylaşmayabilir. Bu nedenle olası farklılıklar yalnızca öğretim programına atfedilemez. Sonuçlar diğer sınıf düzeylerine veya tüm TYMM materyallerine genellenemez.
 
-Kodlama, soru yönergesinin metinle kurduğu ilişkiyi araştırmacı kararlarıyla sınıflandırır. Sınır vakaları, açık karar kuralları, uzman görüşü, pilot çalışma ve bağımsız kodlayıcı uyumuyla yönetilecek olsa da kategoriler arası yorum farkı tümüyle ortadan kalkmayabilir. Soruların sınıfta nasıl uygulandığı ve öğrencilerin gerçek yanıtları incelenmediğinden, kadran dağılımından öğrenme etkisi çıkarılamaz.
+Önemli bir sınırlılık, kodların model destekli tek bir ön tasnife dayanmasıdır. PDF metin katmanından alınan madde sınırları ve kodlar kaynak sayfaların tümünde insan tarafından doğrulanmamış; birden çok işlem içeren bazı yönergeler ayrı analiz birimlerine bölünmemiştir. Alan uzmanı incelemesi, bağımsız ikinci kodlayıcı ve kappa bulunmadığından kodlama güvenirliği gösterilememektedir. Bu nedenle sayısal sonuçlar nihai araştırma bulgusu değil, araştırmacının denetlemesi gereken ön sonuçlardır.
+
+Örneklem büyüklükleri de dengesizdir: birincil analizde TYMM için 26 madde vardır ve planlanan 150 madde eşiği karşılanmamıştır. 43 sınırda maddenin dahil edilmesiyle açık soru payının yönünün değişmesi, kapsam seçimine duyarlılığı göstermektedir. Seyrek hücreler, madde kümelenmesi ve bu ön kodlama durumu nedeniyle çıkarımsal istatistik uygulanmamıştır. Soruların sınıfta nasıl kullanıldığı ve öğrencilerin gerçek yanıtları incelenmediğinden, kadran dağılımından öğrenme etkisi çıkarılamaz.
 
 Kadran, soru açıklığı ve yanıt kaynağına odaklanır; bilişsel karmaşıklığı, dilsel güçlüğü, kapsayıcılığı veya müfredat kazanımıyla uyumu doğrudan ölçmez. İleriki çalışmalarda bu boyutlar ayrı kodlama çerçeveleriyle ele alınabilir. Ayrıca soru maddelerinin aynı metin içinde kümelenmesi, klasik bağımsızlık varsayımına dayalı istatistiksel testlerin yorumunu sınırlar; sonuçlar bu nedenle betimsel bulgular ve etki büyüklükleriyle birlikte değerlendirilmelidir.
 
-Çalışmanın karşılaştırma birimi aynı yazarların iki ayrı baskısı veya aynı metin havuzundan seçilmiş eşleştirilmiş sorular değildir. Dolayısıyla program dönemi ile kitabın yazım, editoryal ve metinsel özellikleri birbirinden ayrıştırılamaz. Ayrıca plan, soru sayısı 150’nin altında kalan kitap kümesi için 10. sınıf materyalinin eklenmesini öngörmesine rağmen kullanıcı kararıyla çalışma 9. sınıfla sınırlı tutulmuştur. Bu karar, örneklem kapsamının planlanan genişlemesini engeller ve sonuçların 9. sınıfla sınırlı yorumlanmasını gerektirir. Kitaplardan birindeki baskı yılı ya da künye bilgisinin eksik olması da kaynakça doğruluğunu ve tekrar üretilebilirliği etkileyebilir; nihai sürümde kullanılan fiziksel/dijital baskının birincil künye bilgisiyle tanımlanması gerekir. Bir başka sınırlılık, analizin soru yönergesini sınıflandırırken öğrencinin gerçek yanıtında oluşabilecek farklılıkları dikkate almamasıdır: kapalı görünen bir soru sınıf tartışmasında açılabilir; açık yönerge ise öğretmen uygulamasında tek doğru yanıtlı hâle gelebilir.
+Çalışmanın karşılaştırma birimi aynı yazarların iki ayrı baskısı veya aynı metin havuzundan seçilmiş eşleştirilmiş sorular değildir. Dolayısıyla program dönemi ile kitabın yazım, editoryal ve metinsel özellikleri birbirinden ayrıştırılamaz. Ayrıca plan, soru sayısı 150’nin altında kalan kitap kümesi için 10. sınıf materyalinin eklenmesini öngörmesine rağmen çalışma 9. sınıfla sınırlı tutulmuştur. Bu karar, örneklem kapsamının planlanan genişlemesini engeller ve sonuçların 9. sınıfla sınırlı yorumlanmasını gerektirir. Kitaplardan birindeki baskı yılı ya da künye bilgisinin eksik olması da kaynakça doğruluğunu ve tekrar üretilebilirliği etkileyebilir; nihai sürümde kullanılan fiziksel/dijital baskının birincil künye bilgisiyle tanımlanması gerekir. Bir başka sınırlılık, analizin soru yönergesini sınıflandırırken öğrencinin gerçek yanıtında oluşabilecek farklılıkları dikkate almamasıdır: kapalı görünen bir soru sınıf tartışmasında açılabilir; açık yönerge ise öğretmen uygulamasında tek doğru yanıtlı hâle gelebilir.
 
 ## 7. Sonuç ve öneriler
 
-Bu araştırma, 2018 programı ve TYMM doğrultusunda hazırlanmış iki 9. sınıf ders kitabındaki metin altı soruları, yanıtın metne dayanması ve sorunun açık ya da kapalı olması ölçütleriyle karşılaştırmak üzere tasarlanmıştır. Çalışmanın temel savı, program değişikliğine ilişkin sorgulama hedeflerinin ders kitabında hangi soru biçimleriyle görünür hâle geldiğinin, doğrudan soru metinleri üzerinden incelenmesi gerektiğidir. Bu taslakta ampirik sonuçlar kodlama tamamlanmadığı için sunulmamaktadır; dağılım, fark ve güvenirlik hakkındaki cümleler gerçek analiz çıktıları elde edilmeden kesinleştirilmemelidir.
+İlk kodlama geçişinde her iki kitapta da K1’in birincil kümenin yaklaşık dörtte üçünü oluşturduğu görülmüştür. Açık yanıt alanı 2018 kitabında %20,6, TYMM kitabında %23,1 olarak hesaplanmış; ancak TYMM kümesindeki az sayıda soru ve kapsam duyarlılığı nedeniyle bu fark doğrulayıcı bir değişim olarak yorumlanamamıştır. Sınırda yönergelerin dahil edilmesi karşılaştırmanın yönünü tersine çevirdiğinden, “Maarif Modeli soruları değiştirdi” biçiminde nedensel bir sonuca varmak için bu tasnif yeterli değildir.
 
-Analiz sonrasında öneriler, bulguların desteklediği ölçüde şu gruplara yöneltilebilir:
+Bu ön bulgular, yayınlanabilir sonuçlara dönüştürülmeden önce 229 satırın kaynak sayfalarla doğrulanmasını, çok parçalı yönergelerin gözden geçirilmesini ve 43 sınırda madde için açık kapsam kararları verilmesini gerektirir. Ardından kod kitabı uzman görüşüne sunulmalı ve mümkünse ikinci bir kodlayıcıyla uyum incelenmelidir. Kadran dağılımı tek başına öğrenci başarısını veya öğretim kalitesini ölçmediğinden, öneriler soru dizilerinin tasarımına ilişkin sınırlı düzeyde tutulmalıdır.
 
 - **Ders kitabı yazarlarına:** Her metin çevresinde doğrudan anlama sorularını, metinsel kanıtla desteklenen çıkarım ve yorum sorularıyla, ayrıca metnin açtığı genel tartışmalarla tamamlamak.
 - **Öğretmenlere:** Mevcut soruları kadrana göre gözden geçirmek; gerektiğinde bir kapalı soruyu metin kanıtına dayalı yorum veya açık tartışma sorusuna dönüştürmek.
 - **Araştırmacılara:** Farklı sınıf düzeylerini, farklı ders kitabı baskılarını ve sınıf içi soru kullanımını incelemek; kadran sonuçlarını öğrenci yanıtı ve öğrenme çıktılarıyla ilişkilendirmek.
-
-Bu önerilerin öncelik ve kapsamı, kadran dağılımı, metin türü ve kodlayıcı uyumu sonuçları elde edildikten sonra yeniden düzenlenmelidir.
 
 ## Kaynakça
 
@@ -267,14 +256,12 @@ Yücel, İ., Türkyılmaz, M., & Sağır, S. (t.y.). *Türk dili ve edebiyatı 9
 
 ## Ek A. Gönderim öncesi tamamlanacaklar
 
-- [ ] `soru_envanteri.tsv` içindeki aday maddeleri kaynak sayfalardan doğrulayıp kapsam dışı olanları ayırmak; çok bileşenli yönergeleri analiz birimine göre bölmek ve nihai kodlama tablosunu oluşturmak.
-- [ ] 9. sınıfla sınırlı kapsamı ve planın 10. sınıf ekleme koşulundan sapmayı yöntem ve sınırlılıklarda belirtmek.
-- [ ] Madde numaralarını ve çok bileşenli maddelerin bölünmesini ikinci araştırmacıyla doğrulamak.
-- [ ] Kod kitabını iki alan uzmanına inceletmek; kapsam dışı maddelerle pilot kodlama yapmak.
-- [ ] Her kitap kümesinden en az yüzde 25 bağımsız çift kodlama yürütmek; ham uyum, Cohen’in κ katsayısı ve güven aralığını hesaplamak.
-- [ ] Kapsam sayımlarını, kadran frekans/yüzdelerini, ki-kare veya uygun kesin testi ve Cramér’in V değerini üretmek.
-- [ ] Metin türü analizini yalnızca örneklem ve hücre frekansı koşulları uygunsa yürütmek.
-- [ ] Bulgular ve tartışma alanlarındaki tüm köşeli parantezleri gerçek sonuçlarla değiştirmek; desteklenmeyen yorumları çıkarmak.
+- [ ] Envanterdeki 229 yönergeyi kaynak PDF sayfalarından tek tek doğrulamak; hatalı madde sınırlarını ve parafrazları düzeltmek.
+- [ ] 43 “Sınırda” madde için kapsam kararını belgelemek; çok bileşenli yönergeleri bağımsız yanıt birimlerine ayırmak.
+- [ ] K1–K4 ön kodlarını insan araştırmacı olarak gözden geçirmek ve gerekçe/karar kurallarını kod kitabında netleştirmek.
+- [ ] Mümkünse bağımsız ikinci kodlayıcıyla pilot ve çift kodlama yapmak; ham uyum ile Cohen’in κ katsayısını raporlamak. İkinci kodlayıcı sağlanamazsa bunu sınırlılık olarak korumak.
+- [ ] TYMM örneklemi 150 sorunun altında kaldığı için 9. sınıfla sınırlı analiz kararını ve 10. sınıfı eklememe gerekçesini doğrulamak.
+- [ ] Kaynak kitapların baskı yılı ve künyesini birincil belge üzerinden tamamlamak; APA 7 biçimini hedef derginin kurallarıyla karşılaştırmak.
+- [ ] İsteğe bağlı metin türü analizini yalnızca tür etiketleri doğrulanıp örneklem ve hücre frekansları uygunsa yürütmek.
 - [ ] Her soru örneğinin kitap ve basılı sayfa bilgisini doğrulamak; telifli soruları uzun biçimde aktarmamak.
-- [ ] Eski ders kitabının baskı yılı ve TYMM kitabının künyesini birincil belge üzerinden doğrulamak; APA 7 biçimini hedef derginin kurallarıyla karşılaştırmak.
 - [ ] Hedef derginin güncel yazım, kaynakça, etik kurul ve benzerlik beyanı koşullarını kontrol etmek.
