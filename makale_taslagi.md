@@ -267,7 +267,8 @@ Yücel, İ., Türkyılmaz, M., & Sağır, S. (t.y.). *Türk dili ve edebiyatı 9
 
 ## Ek A. Gönderim öncesi tamamlanacaklar
 
-- [ ] Her iki kitabın soru maddelerini kapsam ölçütlerine göre tarayıp nihai kodlama tablosunu oluşturmak; 9. sınıfla sınırlı kapsamı ve planın 10. sınıf ekleme koşulundan sapmayı yöntem ve sınırlılıklarda belirtmek.
+- [ ] `soru_envanteri.tsv` içindeki aday maddeleri kaynak sayfalardan doğrulayıp kapsam dışı olanları ayırmak; çok bileşenli yönergeleri analiz birimine göre bölmek ve nihai kodlama tablosunu oluşturmak.
+- [ ] 9. sınıfla sınırlı kapsamı ve planın 10. sınıf ekleme koşulundan sapmayı yöntem ve sınırlılıklarda belirtmek.
 - [ ] Madde numaralarını ve çok bileşenli maddelerin bölünmesini ikinci araştırmacıyla doğrulamak.
 - [ ] Kod kitabını iki alan uzmanına inceletmek; kapsam dışı maddelerle pilot kodlama yapmak.
 - [ ] Her kitap kümesinden en az yüzde 25 bağımsız çift kodlama yürütmek; ham uyum, Cohen’in κ katsayısı ve güven aralığını hesaplamak.
